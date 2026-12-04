@@ -92,7 +92,7 @@
     "@forsakringskassan/eslint-config-jest": "15.14.2",
     "@forsakringskassan/eslint-config-typescript": "15.14.0",
     "@forsakringskassan/eslint-config-typescript-typeinfo": "15.14.0",
-    "@forsakringskassan/eslint-config-vue": "15.14.3",
+    "@forsakringskassan/eslint-config-vue": "15.14.6",
     "@forsakringskassan/jest-config": "30.4.7",
     "@forsakringskassan/prettier-config": "3.7.15",
     "@html-validate/release-scripts": "7.7.0",
