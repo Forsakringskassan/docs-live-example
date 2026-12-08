@@ -113,7 +113,7 @@
     "sass": "1.108.2",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "vue": "3.5.47",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.0"
   },
   "peerDependencies": {
     "html-validate": ">= 7.9.0",
