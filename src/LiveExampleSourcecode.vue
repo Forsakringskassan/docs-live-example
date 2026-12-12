@@ -131,7 +131,7 @@ function onToggleCode(): void {
     display: none;
 }
 
-.collapsed[aria-expanded="true"] {
+.collapsed.expanded {
     display: block;
 }
 </style>

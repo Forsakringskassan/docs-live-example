@@ -9,8 +9,6 @@ export default defineConfig({
             htmlvalidate.install(on, {
                 rules: {
                     "require-sri": ["error", { target: "crossorigin" }],
-                    /* temporary: aria-expanded on code panel <div>, fixed in #139 */
-                    "aria-allowed-attr": "off",
                 },
             });
         },
@@ -33,8 +31,6 @@ export default defineConfig({
             htmlvalidate.install(on, {
                 rules: {
                     "require-sri": ["error", { target: "crossorigin" }],
-                    /* temporary: aria-expanded on code panel <div>, fixed in #139 */
-                    "aria-allowed-attr": "off",
                 },
             });
         },

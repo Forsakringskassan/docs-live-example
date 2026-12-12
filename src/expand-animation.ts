@@ -8,6 +8,7 @@ export interface ExpandAnimation {
 const DURATION = 400; /* ms */
 
 const ClassNames = {
+    EXPANDED: "expanded",
     EXPANDING: "expanding",
     COLLAPSING: "collapsing",
 };
@@ -45,10 +46,10 @@ export function expandAnimation(element: HTMLElement): ExpandAnimation {
 
             if (isOpen.value) {
                 isOpen.value = false;
-                element.setAttribute("aria-expanded", "false");
+                element.classList.remove(ClassNames.EXPANDED);
             } else {
                 isOpen.value = true;
-                element.setAttribute("aria-expanded", "true");
+                element.classList.add(ClassNames.EXPANDED);
             }
         },
     };
@@ -90,7 +91,7 @@ export function expandAnimation(element: HTMLElement): ExpandAnimation {
         if (animation) {
             currentHeight = element.getBoundingClientRect().height;
         }
-        element.setAttribute("aria-expanded", "true");
+        element.classList.add(ClassNames.EXPANDED);
         /* reading offsetHeight in expand() forces a synchronous layout so no frame delay is needed */
         expand(currentHeight);
     }
@@ -129,7 +130,7 @@ export function expandAnimation(element: HTMLElement): ExpandAnimation {
     }
 
     function onAnimationFinish(open: boolean): void {
-        element.setAttribute("aria-expanded", open ? "true" : "false");
+        element.classList.toggle(ClassNames.EXPANDED, open);
         animation = null;
         isClosing = false;
         isExpanding = false;
