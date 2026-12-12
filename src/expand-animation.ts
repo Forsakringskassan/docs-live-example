@@ -91,9 +91,8 @@ export function expandAnimation(element: HTMLElement): ExpandAnimation {
             currentHeight = element.getBoundingClientRect().height;
         }
         element.setAttribute("aria-expanded", "true");
-        window.requestAnimationFrame(() => {
-            expand(currentHeight);
-        });
+        /* reading offsetHeight in expand() forces a synchronous layout so no frame delay is needed */
+        expand(currentHeight);
     }
 
     function expand(currentHeight: number): void {
