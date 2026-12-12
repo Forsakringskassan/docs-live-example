@@ -5,5 +5,5 @@
         "ignoreDeprecations": "6.0",
         "rootDir": "."
     },
-    "include": ["**/*.ts"]
+    "include": ["**/*.ts", "../src/@types/*.d.ts"]
 }

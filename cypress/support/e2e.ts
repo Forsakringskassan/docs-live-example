@@ -1,1 +1,1 @@
-// Cypress requires this file
+import "cypress-html-validate/commands";

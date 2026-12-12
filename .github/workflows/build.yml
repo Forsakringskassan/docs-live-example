@@ -71,3 +71,31 @@ jobs:
                   name: cypress-e2e-screenshots
                   path: cypress/screenshots
                   if-no-files-found: ignore
+    cypress-component:
+        name: Cypress Component Tests
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout
+              uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+            - name: Use Node.js 22.x
+              uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+              with:
+                  node-version: 22.x
+            - name: Install dependencies
+              run: npm ci
+            - name: Build
+              run: npm run build
+            - name: Cypress component tests
+              uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
+              with:
+                  summary-title: "Component tests"
+                  component: true
+                  build: npx cypress info
+                  browser: chrome
+                  quiet: true
+            - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+              if: always()
+              with:
+                  name: cypress-component-screenshots
+                  path: cypress/screenshots
+                  if-no-files-found: ignore
