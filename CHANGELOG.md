@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [3.0.5](https://github.com/Forsakringskassan/docs-live-example/compare/v3.0.4...v3.0.5) (2026-12-14)
+
+### Bug Fixes
+
+* remove invalid aria-expanded from code panel ([3881057](https://github.com/Forsakringskassan/docs-live-example/commit/3881057e2e85c3b99ff058e7eb890f43e09dcd2c))
+
 ## [3.0.4](https://github.com/Forsakringskassan/docs-live-example/compare/v3.0.3...v3.0.4) (2026-11-28)
 
 ### Bug Fixes
