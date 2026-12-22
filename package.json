@@ -115,7 +115,7 @@
     "sass": "1.109.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "vite": "8.4.4",
-    "vue": "3.5.47",
+    "vue": "3.5.48",
     "vue-tsc": "3.4.3"
   },
   "peerDependencies": {
