@@ -87,7 +87,7 @@
   "devDependencies": {
     "@fkui/tsconfig": "7.2.0",
     "@forsakringskassan/commitlint-config": "4.2.8",
-    "@forsakringskassan/eslint-config": "15.15.3",
+    "@forsakringskassan/eslint-config": "15.15.6",
     "@forsakringskassan/eslint-config-cli": "15.15.0",
     "@forsakringskassan/eslint-config-jest": "15.15.5",
     "@forsakringskassan/eslint-config-typescript": "15.15.0",
