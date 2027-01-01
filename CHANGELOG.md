@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [3.0.6](https://github.com/Forsakringskassan/docs-live-example/compare/v3.0.5...v3.0.6) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** update dependency highlight.js to v11.13.0 ([4093e21](https://github.com/Forsakringskassan/docs-live-example/commit/4093e21878f8a3f64860ef67a2561ba3c19f5359))
+
 ## [3.0.5](https://github.com/Forsakringskassan/docs-live-example/compare/v3.0.4...v3.0.5) (2026-12-14)
 
 ### Bug Fixes
